@@ -1,11 +1,11 @@
-# :mortar_board: Practice 3
+# :mortar_board: Practice 4
 
 [![License:
 GPL-3](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](https://choosealicense.com/licenses/gpl-3.0/)
 
 
 > [!IMPORTANT]  
-> This project is the result of the Practice 2 of the training course
+> This project is the result of the Practice 3 of the training course
 > [Reproducible Research in Computational Ecology](https://rdatatoolbox.github.io).
 
 
@@ -25,6 +25,7 @@ This project is structured as follow:
 ├─ .here                                      # Dummy file used to detect project root
 ├─ README.md                                  # Presentation of the project
 ├─ LICENSE.md                                 # License of the project
+├─ DESCRIPTION                                # Project metadata
 ├─ data/                                      # Contains raw data
 |  └─ wildfinder/                             # WWF WildFinder database
 |     ├─ wildfinder-ecoregions_list.csv
